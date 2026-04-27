@@ -4,7 +4,8 @@ Thanks for your interest in improving HSL Kaupunkipyörä Exporter.
 
 ## Before you start
 
-- Search existing [issues](https://github.com/nikosavola/hsl-kaupunkipyora-exporter/issues) and pull requests to avoid duplicate work.
+- Search existing [issues](https://github.com/nikosavola/hsl-kaupunkipyora-exporter/issues) and pull requests to avoid
+  duplicate work.
 - For larger changes, open or comment on an issue first so the approach can be discussed.
 - Keep pull requests focused. Please avoid unrelated cleanup in the same PR.
 
@@ -31,10 +32,10 @@ If you are changing formatting or lint-sensitive files, run the relevant project
 ## Pull requests
 
 1. Fork the repository and create a branch from `main`.
-2. Make the smallest change that solves the issue.
-3. Add or update tests when behavior changes.
-4. Update documentation when needed.
-5. Open a pull request with a clear description of the problem and solution.
+1. Make the smallest change that solves the issue.
+1. Add or update tests when behavior changes.
+1. Update documentation when needed.
+1. Open a pull request with a clear description of the problem and solution.
 
 ## Commit messages
 
